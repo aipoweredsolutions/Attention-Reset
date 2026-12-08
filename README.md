@@ -66,7 +66,7 @@ Examples are built in. Mark goals complete or reopen them, and filter by Active,
 An optional programme. Pick 1–8 daily activities and decide how many make a day count as complete. A short prompt is shown each day across four themed weeks: Notice, Add friction, Replace, Sustain. **Missed days never reset your progress**: they show as missed and you can fill in earlier days later. You can edit the programme, add a reflection each day, end it early, or archive it when finished. Past programmes are kept.
 
 ### Settings
-Theme (light, dark or match your device), page tips, the welcome guide, export and import of backups, sample data, and reset.
+- Theme (light, dark or match your device), five colour palettes (white, light pink, light purple, light sage and light teal), page tips, the welcome guide, export and import of backups, sample data, and reset.
 
 ---
 
